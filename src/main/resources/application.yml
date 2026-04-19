@@ -1,0 +1,6 @@
+spring.application.name: Entretien-Infotel
+
+entretien:
+  url: http://localhost:8080
+  localisation: 48.856614,2.3522219
+  distance: 100000
