@@ -7,11 +7,16 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class EntretienInfotelApplication {
 
     /*
-    *   Je veux au démarrage de l'application un log qui affiche l'ensemble de mes propriété application.yml
-    *   Mes propriétés : valeur de la variable url, localisation, distance
-    *   toutes présentes dans le fichier application.yml
-    *
-    * */
+     Développer un endpoint Restfull :
+     Qui prend un body {"name":"ton prenom"} et qui retourne
+     un body {"responseString":"Hello ton prenom, tu es à une distance de "la valeur de ta proriété dans application.yml"}
+         /!\, il faut que la réponse contienne responseString en propriété du json de la réponse
+
+         ouvrir CMD le curl suivant doit marcher :
+
+curl --location 'http://localhost:8080' --header 'Content-Type: application/json' --data '{"name": "My Name"}'
+
+     * */
 
 
     public static void main(String[] args) {
